@@ -71,11 +71,15 @@ Keep the Flask server running and open a second terminal in the project root:
 The checker verifies the member list, boolean values, update persistence, invalid request bodies and unknown member IDs.
 
 For failed-save testing, follow `failure_testing.md`. For responsive checks, follow `mobile_checklist.md`.
+## 🚀 Live Demo
 
-## Screenshots
-Add your own screenshots after running the project:
-- `screenshot-desktop.png`
-- `screenshot-mobile.png`
+Try the application here:
+
+[**Open Team Availability Tracker**](https://team-availability-management-system.onrender.com)
+
+## 📸 Project Screenshot
+
+![Team Availability Tracker](confirmed_update.png)
 
 ## Learning outcomes
 - Creating REST endpoints with Flask.
